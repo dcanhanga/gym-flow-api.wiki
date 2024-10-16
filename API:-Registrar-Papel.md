@@ -42,7 +42,7 @@ A API **Registrar Papel** é responsável por adicionar novos papéis de usuári
   }
   ```
 
-- **403 Forbidden:**: Acesso negado. Apenas usuários SUPER_ADMIN podem criar papéis.
+- **403 Forbidden:**: Acesso negado. Apenas usuários MANAGER podem criar papéis.
   ```json
   {
     "message": "ACCESS_DENIED_ONLY_'SUPER_ADMIN'_USERS_CAN_CREATE_ROLES"
