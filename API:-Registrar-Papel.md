@@ -1,7 +1,7 @@
 # API: Registrar Papel
 
 ## Visão Geral
-A API **Registrar Papel** é responsável por adicionar novos papéis de usuário ao sistema. Os papéis podem incluir "SUPER_ADMIN", "ADMIN" e "REGULAR_USER". Este processo envolve a validação do papel, a verificação de duplicatas e a garantia de que apenas um **SUPER_ADMIN** pode criar novos papéis. Os papéis válidos são então persistidos no banco de dados.
+A API **Registrar Papel** é responsável por adicionar novos papéis de usuário ao sistema. Os papéis podem incluir "MANAGER", "ADMIN" e "USER". Este processo envolve a validação do papel, a verificação de duplicatas e a garantia de que apenas um **SUPER_ADMIN** pode criar novos papéis. Os papéis válidos são então persistidos no banco de dados.
 
 ## Endpoints
 
